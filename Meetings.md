@@ -1,1 +1,1 @@
-Meetings:* [2015-03-14 - Initial Meetup](2015-03-14-Initial_Meetup)
+Meetings:* [2015-03-14 - Initial Meetup](2015-03-14 Initial Meetup)
