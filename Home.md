@@ -1,4 +1,4 @@
 Subrosa wiki
 
-  * [[Home/Meetings]]
+  * [[Meetings]]
 
